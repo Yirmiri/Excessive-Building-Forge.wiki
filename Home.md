@@ -4,7 +4,7 @@
 ## Wiki Pages
 * [Blocks](https://github.com/Yirmiri/Excessive-Building/wiki/Blocks)
 * Items
-* Other/Misc
+* Misc Features
 
 Note: Some information may not be accurate if you are using older versions, the information contained within this wiki is updated for the latest release of the mod, so beware old version users.
 
