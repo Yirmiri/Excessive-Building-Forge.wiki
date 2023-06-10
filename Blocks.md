@@ -6,14 +6,18 @@
 
 ## Asphalt
 * While entities are on top of this block they receive speed I (having speed before going onto it will not stack the speed but will not override the time left on it!)
-
-## Unique Crafting Tables
-* These work identically to normal crafting tables.
-* Can be crafted with 4 of the corresponding plank type.
-* Normal crafting tables can still be crafted from 4 planks (as long as one is different), or using the [Polymorph](https://www.curseforge.com/minecraft/mc-mods/polymorph) mod.
+* These can only be obtained from construction worker villagers, [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Misc_Features)
 
 ## Vertical Stairs
 * These have the same properties as their full block counterparts.
 * Can be placed in cardinal directions.
 * Have a unique hitbox.
 * There are no plans for vertical slabs, however if you are looking for some check out [Quark](https://www.curseforge.com/minecraft/mc-mods/quark) mod.
+
+## Unique Crafting Tables
+* These work identically to normal crafting tables.
+* Can be crafted with 4 of the corresponding plank type.
+* Normal crafting tables can still be crafted from 4 planks (as long as one is different), or using the [Polymorph](https://www.curseforge.com/minecraft/mc-mods/polymorph) mod.
+
+## Construction Table
+* Villagers will change their profession when this is placed nearby, [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Blocks/_edit)
