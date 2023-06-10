@@ -6,5 +6,5 @@
 * Items
 * Other/Misc
 
-Note: Some information may not be accurate if you are using older versions, the information contained within this wiki is updated for the latest release of the mod, so beware old version users.
-Note (but again): Some features in the _(upcoming)_ Fabric port of the mod may not be 100% accurate either, there may be some very minor differences but most information should still be relevant.
+### Note: Some information may not be accurate if you are using older versions, the information contained within this wiki is updated for the latest release of the mod, so beware old version users.
+### Note (but again): Some features in the _(upcoming)_ Fabric port of the mod may not be 100% accurate either, there may be some very minor differences but most information should still be relevant.
