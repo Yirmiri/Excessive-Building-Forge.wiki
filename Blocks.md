@@ -1,6 +1,11 @@
 ## Generic Blocks
-* A bunch of new building blocks such as cobblestone bricks, mosaic wood, tiles and more to help you build!
-* Nothing else worth noting about them
+* A bunch of new building blocks such as cobblestone bricks, mosaic wood, tiles!, there isn't a lot worth noting however the ones that do are listed below.
+* [Soul Sandstone]: Can be used for soul speed boots or soul fire just like other soul blocks (double slabs do not cause soul fire but still stay on fire forever in case you want normal fire)
+* [Brimstone]: Clusters of brimstone will generate inside of netherrack throughout the Nether.
+* [Fiery Crystal]: Chunks of fiery crystals will generate in the Basalt Deltas (a lot more under lava).
+
+## Asphalt
+* While entities are on top of this block they receive speed I (having speed before going onto it will not stack the speed but will not override the time left on it!)
 
 ## Unique Crafting Tables
 * These work identically to normal crafting tables.
