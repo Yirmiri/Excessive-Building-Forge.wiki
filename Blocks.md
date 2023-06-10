@@ -6,7 +6,7 @@
 
 ## Asphalt
 * While entities are on top of this block they receive speed I (having speed before going onto it will not stack the speed but will not override the time left on it!)
-* These can only be obtained from construction worker villagers, [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Misc-Features)
+* These can only be obtained from construction worker villagers, [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Misc-Features#construction-worker-villager)
 
 ## Vertical Stairs
 * These have the same properties as their full block counterparts.
@@ -20,4 +20,4 @@
 * Normal crafting tables can still be crafted from 4 planks (as long as one is different), or using the [Polymorph](https://www.curseforge.com/minecraft/mc-mods/polymorph) mod.
 
 ## Construction Table
-* Villagers will change their profession when this is placed nearby, [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Misc-Features)
+* Villagers will change their profession when this is placed nearby, [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Misc-Features#construction-worker-villager)
