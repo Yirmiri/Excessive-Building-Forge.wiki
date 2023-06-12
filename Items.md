@@ -1,3 +1,3 @@
 ## Fiery Crystal
-* The only current item in the mod, can be used to craft various light blocks.
+* The only current item in the mod, can be used to craft various light blocks and sulfuric brimstone.
 * Drops from fiery crystal blocks, [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Blocks).
