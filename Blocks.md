@@ -14,10 +14,10 @@
 * Have a unique hitbox.
 * There are no plans for vertical slabs, however if you are looking for some check out [Quark](https://www.curseforge.com/minecraft/mc-mods/quark) mod.
 
-## Unique Crafting Tables
+## Crafting Table Variants
 * These work identically to normal crafting tables.
 * Can be crafted with 4 of the corresponding plank type.
-* Normal crafting tables can still be crafted from 4 planks (as long as one is different), or using the [Polymorph](https://www.curseforge.com/minecraft/mc-mods/polymorph) mod.
+* Colored crafting tables can also be crafted using any crafting table and any wool.
 
 ## Construction Table
 * Villagers will change their profession when this is placed nearby, [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Misc-Features#construction-worker-villager)
