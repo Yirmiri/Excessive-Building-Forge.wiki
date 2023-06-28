@@ -6,6 +6,7 @@
 (https://github.com/Yirmiri/Excessive-Building/wiki/Items#fiery-crystal)
 * [Crystal Glass]: Can be made from crystal items and are similar to stained glass just without the tint effect.
 * [Quartz Ore]: Acts like nether quartz ore but generates in lower stone levels of the Overworld.
+* [Soul Magma Block]: Acts just like normal magma blocks but has the properties of other soul blocks, they can be found in soul patches in lower height levels.
 
 ## Asphalt
 * While entities are on top of this block they receive speed I (having speed before going onto it will not stack the speed but will not override the time left on it!)
