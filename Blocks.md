@@ -5,7 +5,10 @@
 * [Fiery Crystal Block]: Chunks of fiery crystals will generate in the Basalt Deltas (a lot more under lava), [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Items#fiery-crystal).
 
 ## Crystal Glass
-* Crystal glass can be made from crystal items and are similar to stained glass just without the tint effect
+* Crystal glass can be made from crystal items and are similar to stained glass just without the tint effect.
+
+## Quartz Ore
+* Quartz ore acts the same as nether quartz ore but generates in lower stone levels of the Overworld.
 
 ## Asphalt
 * While entities are on top of this block they receive speed I (having speed before going onto it will not stack the speed but will not override the time left on it!)
