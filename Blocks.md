@@ -4,6 +4,9 @@
 * [Brimstone]: Clusters of brimstone will generate inside of netherrack throughout the Nether.
 * [Fiery Crystal Block]: Chunks of fiery crystals will generate in the Basalt Deltas (a lot more under lava), [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Items#fiery-crystal).
 
+## Crystal Glass
+* Crystal glass can be made from crystal items and are similar to stained glass just without the tint effect
+
 ## Asphalt
 * While entities are on top of this block they receive speed I (having speed before going onto it will not stack the speed but will not override the time left on it!)
 * These can only be obtained from construction worker villagers, [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Misc-Features#construction-worker-villager)
