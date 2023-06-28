@@ -24,4 +24,4 @@
 * Colored crafting tables can also be crafted using any crafting table and any wool (currently you cannot choose the color but this may change in the future).
 
 ## Construction Table
-* Villagers will change their profession when this is placed nearby, [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Misc-Features#construction-worker-villager)
+* Villagers will change their profession to a construction worker when this is placed nearby, [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Misc-Features#construction-worker-villager)
