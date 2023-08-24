@@ -20,7 +20,7 @@
 ## Crafting Table Variants
 * These work identically to normal crafting tables.
 * Can be crafted with 4 of the corresponding plank type.
-* Colored crafting tables can also be crafted using any crafting table and any wool (currently you cannot choose the color but this may change in the future).
+* Colored crafting tables can also be crafted using any crafting table and any wool (currently the color of the crafting table is different per crafting table but there are plans to add all 16 colors to each variant in future releases).
 
 ## Construction Table
 * Villagers will change their profession to a construction worker when this is placed nearby, [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Misc-Features#construction-worker-villager)
