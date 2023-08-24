@@ -24,3 +24,5 @@
 
 ## Construction Table
 * Villagers will change their profession to a construction worker when this is placed nearby, [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Misc-Features#construction-worker-villager)
+
+Page last updated: **8/24/23**
