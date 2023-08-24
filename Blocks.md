@@ -2,8 +2,7 @@
 * A bunch of new building blocks such as cobblestone bricks, mosaic wood, tiles!, there isn't a lot worth noting however the ones that do are listed below.
 * [Soul Sandstone]: Can be used for soul speed boots or soul fire just like other soul blocks (double slabs do not cause soul fire but still stay on fire forever in case you want normal fire)
 * [Brimstone]: Clusters of brimstone will generate inside of netherrack throughout the Nether.
-* [Fiery Crystal Block]: Chunks of fiery crystals will generate in the Basalt Deltas (a lot more under lava), [more information here]
-(https://github.com/Yirmiri/Excessive-Building/wiki/Items#fiery-crystal)
+* [Fiery Crystal Block]: Chunks of fiery crystals will generate in the Basalt Deltas (a lot more under lava), [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Items#fiery-crystal)
 * [Crystal Glass]: Can be made from crystal items and are similar to stained glass just without the tint effect.
 * [Quartz Ore]: Acts like nether quartz ore but generates in lower stone levels of the Overworld.
 * [Soul Magma Block]: Acts just like normal magma blocks but has the properties of other soul blocks, they can be found in soul patches in lower height levels.
