@@ -1,4 +1,4 @@
-# Welcome to the Excessive Building wiki!
+# Welcome to the official Excessive Building wiki!
 ![](https://media.discordapp.net/attachments/883925829522976769/1117660813805756536/2023-a04-07_01.34.24_-_Copy_-_Copy.png)
 
 ## Wiki Pages
