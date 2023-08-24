@@ -8,6 +8,6 @@
 
 Note: Some information may not be accurate if you are using older versions. The information contained within this wiki is updated for the latest release of the mod, so beware old version users. (sometimes the wiki won't be up to date, you can see when the last update was on the bottom of this page :>)
 
-Note (but again): Some features in the Fabric port of the mod may not be 100% accurate either, there may be some very minor differences but most information should still be relevant.
+Note (but again): Due to Fabric not being our main mod-loader version some features in the Fabric port of the mod may not be 100% accurate either, there may be some very minor differences but most information should still be relevant.
 
 Last Updated: 7/??/23
