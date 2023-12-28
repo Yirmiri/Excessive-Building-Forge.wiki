@@ -1,5 +1,6 @@
 ## Loot Table Changes
 * Granite, diorite, and andesite now dropped cobbled variants when silk touch is not used (you can smelt cobbled stone variants into their smooth counterparts).
+* Sniffers now have a 25% chance to dig up ancient saplings.
 
 ## Construction Worker Villager
 (currently disabled in versions 1.20.1 versions but will return in future releases)
@@ -7,4 +8,4 @@
 * Construction workers sell various building blocks from the mod and some vanilla ones for cheap prices.
 * Asphalt blocks are only obtainable from construction worker villagers at their master level, [more information about asphalt here](https://github.com/Yirmiri/Excessive-Building/wiki/Blocks#asphalt).
 
-Page last updated: **8/24/23**
+Page last updated: **12/28/23**
