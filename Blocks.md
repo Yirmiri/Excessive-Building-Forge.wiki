@@ -1,9 +1,9 @@
 ## Generic Blocks
 * A bunch of new building blocks such as cobblestone bricks, mosaic wood, tiles, and much more! There isn't a lot worth noting however the ones that do are listed below.
 * [Ancient Wood]: Can be obtained via the sapling which can only be found from sniffers sniffing up seeds, it has a 25% chance to appear alongside sniffer seeds when digging.
-* [Soul Sandstone]: Can be used for soul speed boots or soul fire just like other soul blocks (double slabs do not cause soul fire but still stay on fire forever in case you want normal fire)
-* [Brimstone]: Clusters of brimstone will generate inside of netherrack throughout the Nether.
-* [Fiery Crystal Block]: Chunks of fiery crystals will generate in the Basalt Deltas (a lot more under lava), [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Items#fiery-crystal)
+* [Soul Sandstone]: Can be used for soul speed boots or soul fire just like other soul blocks (double slabs do not cause soul fire but still stay on fire forever in case you want normal fire).
+* [Brimstone]: Brimstone is a new nether block that generates as the middle bit of Nether geodes
+* [Crystal Blocks]: Two new geodes can be found generating inside the Nether, the fiery geode & the kyanite geode which drop crystals that can craft various items.
 * [Crystal Glass]: Can be made from crystals and vary in different patterns based on the material, they also have pane variants.
 * [Quartz Ore]: Acts like nether quartz ore but generates in lower stone/deepslate levels of the Overworld as easier access to the ore.
 * [Soul Magma Block]: Acts just like normal magma blocks but has the properties of other soul blocks, they can be found in soul patches in lower height levels & will deal more damage to the player.
