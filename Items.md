@@ -1,3 +1,5 @@
+## [Home Page](https://github.com/Yirmiri/Excessive-Building/wiki)
+
 ## Crystals
 * Can be used to craft various light blocks, glass blocks, and sulfuric brimstone.
 * Drops from crystal blocks, [more information here](https://github.com/Yirmiri/Excessive-Building/wiki/Blocks).
