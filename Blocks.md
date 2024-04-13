@@ -1,3 +1,5 @@
+## [Home Page](https://github.com/Yirmiri/Excessive-Building/wiki)
+
 ## Generic Blocks
 * A bunch of new building blocks such as cobblestone bricks, mosaic wood, tiles, and much more! There isn't a lot worth noting however the ones that do are listed below.
 * [Ancient Wood]: Can be obtained via the sapling which can only be found from sniffers sniffing up seeds, it has a 25% chance to appear alongside sniffer seeds when digging.
