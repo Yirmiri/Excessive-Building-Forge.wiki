@@ -1,6 +1,8 @@
+## [Home Page](https://github.com/Yirmiri/Excessive-Building/wiki)
+
 ## Loot Table Changes
 * Granite, diorite, and andesite now dropped cobbled variants when silk touch is not used (you can smelt cobbled stone variants into their smooth counterparts).
-* Sniffers now have a 25% chance to dig up ancient saplings.
+* Sniffers now have a 30% chance to dig up ancient saplings.
 
 ## Villager Changes
 * Stone masons will now sell new blocks most notably; cobbled bricks, scaffolding, and asphalt
